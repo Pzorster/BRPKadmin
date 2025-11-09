@@ -1,0 +1,552 @@
+{
+  "personell": [
+    {
+      "name": "Ole",
+      "lastName": "Hansen",
+      "dateOfBirth": "1995-03-15",
+      "konto": "12345678901",
+      "bruttoLonnAr": 45000,
+      "skattAr": 11250,
+      "bruttoLonnDag": 3750,
+      "skattDag": 938,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-01",
+          "periodeTil": "2025-10-15",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Instruktør",
+          "timer": 6,
+          "sats": 300
+        },
+        {
+          "periodeFra": "2025-10-16",
+          "periodeTil": "2025-10-31",
+          "sted": "Åsane",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 5.5,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Kari",
+      "lastName": "Johansen",
+      "dateOfBirth": "1998-07-22",
+      "konto": "98765432109",
+      "bruttoLonnAr": 32000,
+      "skattAr": 8000,
+      "bruttoLonnDag": 2500,
+      "skattDag": 625,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-05",
+          "periodeTil": "2025-10-19",
+          "sted": "Laksevåg",
+          "gruppe": "Nybegynnere",
+          "rolle": "Assistent",
+          "timer": 8,
+          "sats": 200
+        },
+        {
+          "periodeFra": "2025-10-20",
+          "periodeTil": "2025-10-31",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Instruktør",
+          "timer": 4.5,
+          "sats": 250
+        }
+      ]
+    },
+    {
+      "name": "Lars",
+      "lastName": "Berg",
+      "dateOfBirth": "1992-11-08",
+      "konto": "11223344556",
+      "bruttoLonnAr": 58000,
+      "skattAr": 14500,
+      "bruttoLonnDag": 4200,
+      "skattDag": 1050,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-01",
+          "periodeTil": "2025-10-14",
+          "sted": "Åsane",
+          "gruppe": "Videregående",
+          "rolle": "Instruktør",
+          "timer": 7,
+          "sats": 300
+        },
+        {
+          "periodeFra": "2025-10-15",
+          "periodeTil": "2025-10-31",
+          "sted": "Laksevåg",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 6,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Ingrid",
+      "lastName": "Olsen",
+      "dateOfBirth": "1996-05-12",
+      "konto": "22334455667",
+      "bruttoLonnAr": 28000,
+      "skattAr": 7000,
+      "bruttoLonnDag": 1800,
+      "skattDag": 450,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-08",
+          "periodeTil": "2025-10-22",
+          "sted": "Fyllingsdalen",
+          "gruppe": "Nybegynnere",
+          "rolle": "Assistent",
+          "timer": 9,
+          "sats": 200
+        }
+      ]
+    },
+    {
+      "name": "Erik",
+      "lastName": "Andersen",
+      "dateOfBirth": "1994-01-30",
+      "konto": "33445566778",
+      "bruttoLonnAr": 52000,
+      "skattAr": 13000,
+      "bruttoLonnDag": 3600,
+      "skattDag": 900,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-02",
+          "periodeTil": "2025-10-16",
+          "sted": "Fana",
+          "gruppe": "Voksne",
+          "rolle": "Koordinator",
+          "timer": 4,
+          "sats": 350
+        },
+        {
+          "periodeFra": "2025-10-17",
+          "periodeTil": "2025-10-31",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 8,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Silje",
+      "lastName": "Nilsen",
+      "dateOfBirth": "1999-09-18",
+      "konto": "44556677889",
+      "bruttoLonnAr": 24000,
+      "skattAr": 6000,
+      "bruttoLonnDag": 1600,
+      "skattDag": 400,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-10",
+          "periodeTil": "2025-10-24",
+          "sted": "Åsane",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Assistent",
+          "timer": 8,
+          "sats": 200
+        }
+      ]
+    },
+    {
+      "name": "Martin",
+      "lastName": "Larsen",
+      "dateOfBirth": "1991-12-05",
+      "konto": "55667788990",
+      "bruttoLonnAr": 67000,
+      "skattAr": 16750,
+      "bruttoLonnDag": 4550,
+      "skattDag": 1138,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-01",
+          "periodeTil": "2025-10-15",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Voksne",
+          "rolle": "Koordinator",
+          "timer": 5,
+          "sats": 350
+        },
+        {
+          "periodeFra": "2025-10-16",
+          "periodeTil": "2025-10-31",
+          "sted": "Laksevåg",
+          "gruppe": "Videregående",
+          "rolle": "Instruktør",
+          "timer": 8,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Emma",
+      "lastName": "Pedersen",
+      "dateOfBirth": "1997-04-25",
+      "konto": "66778899001",
+      "bruttoLonnAr": 38000,
+      "skattAr": 9500,
+      "bruttoLonnDag": 2750,
+      "skattDag": 688,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-05",
+          "periodeTil": "2025-10-19",
+          "sted": "Fyllingsdalen",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Instruktør",
+          "timer": 7,
+          "sats": 250
+        },
+        {
+          "periodeFra": "2025-10-20",
+          "periodeTil": "2025-10-31",
+          "sted": "Fana",
+          "gruppe": "Nybegynnere",
+          "rolle": "Instruktør",
+          "timer": 4,
+          "sats": 250
+        }
+      ]
+    },
+    {
+      "name": "Thomas",
+      "lastName": "Kristiansen",
+      "dateOfBirth": "1993-08-14",
+      "konto": "77889900112",
+      "bruttoLonnAr": 49000,
+      "skattAr": 12250,
+      "bruttoLonnDag": 3300,
+      "skattDag": 825,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-03",
+          "periodeTil": "2025-10-17",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 11,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Sofie",
+      "lastName": "Haugen",
+      "dateOfBirth": "2000-02-08",
+      "konto": "88990011223",
+      "bruttoLonnAr": 19000,
+      "skattAr": 4750,
+      "bruttoLonnDag": 1400,
+      "skattDag": 350,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-12",
+          "periodeTil": "2025-10-26",
+          "sted": "Åsane",
+          "gruppe": "Nybegynnere",
+          "rolle": "Assistent",
+          "timer": 7,
+          "sats": 200
+        }
+      ]
+    },
+    {
+      "name": "Jonas",
+      "lastName": "Moen",
+      "dateOfBirth": "1995-11-20",
+      "konto": "99001122334",
+      "bruttoLonnAr": 55000,
+      "skattAr": 13750,
+      "bruttoLonnDag": 3900,
+      "skattDag": 975,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-01",
+          "periodeTil": "2025-10-15",
+          "sted": "Laksevåg",
+          "gruppe": "Voksne",
+          "rolle": "Instruktør",
+          "timer": 6.5,
+          "sats": 300
+        },
+        {
+          "periodeFra": "2025-10-16",
+          "periodeTil": "2025-10-31",
+          "sted": "Fyllingsdalen",
+          "gruppe": "Videregående",
+          "rolle": "Koordinator",
+          "timer": 4,
+          "sats": 350
+        }
+      ]
+    },
+    {
+      "name": "Maria",
+      "lastName": "Solberg",
+      "dateOfBirth": "1998-06-03",
+      "konto": "10111213141",
+      "bruttoLonnAr": 41000,
+      "skattAr": 10250,
+      "bruttoLonnDag": 2900,
+      "skattDag": 725,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-07",
+          "periodeTil": "2025-10-21",
+          "sted": "Fana",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Instruktør",
+          "timer": 8,
+          "sats": 250
+        },
+        {
+          "periodeFra": "2025-10-22",
+          "periodeTil": "2025-10-31",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 3.5,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Henrik",
+      "lastName": "Svendsen",
+      "dateOfBirth": "1992-03-17",
+      "konto": "20212223242",
+      "bruttoLonnAr": 62000,
+      "skattAr": 15500,
+      "bruttoLonnDag": 4100,
+      "skattDag": 1025,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-02",
+          "periodeTil": "2025-10-16",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Voksne",
+          "rolle": "Koordinator",
+          "timer": 5,
+          "sats": 350
+        },
+        {
+          "periodeFra": "2025-10-17",
+          "periodeTil": "2025-10-31",
+          "sted": "Åsane",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 7.5,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Lena",
+      "lastName": "Bakke",
+      "dateOfBirth": "1996-10-11",
+      "konto": "30313233343",
+      "bruttoLonnAr": 35000,
+      "skattAr": 8750,
+      "bruttoLonnDag": 2200,
+      "skattDag": 550,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-09",
+          "periodeTil": "2025-10-23",
+          "sted": "Laksevåg",
+          "gruppe": "Nybegynnere",
+          "rolle": "Assistent",
+          "timer": 11,
+          "sats": 200
+        }
+      ]
+    },
+    {
+      "name": "Andreas",
+      "lastName": "Dahl",
+      "dateOfBirth": "1994-07-29",
+      "konto": "40414243444",
+      "bruttoLonnAr": 47000,
+      "skattAr": 11750,
+      "bruttoLonnDag": 3250,
+      "skattDag": 813,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-04",
+          "periodeTil": "2025-10-18",
+          "sted": "Fyllingsdalen",
+          "gruppe": "Ungdom 11-15 år",
+          "rolle": "Instruktør",
+          "timer": 9,
+          "sats": 300
+        },
+        {
+          "periodeFra": "2025-10-19",
+          "periodeTil": "2025-10-31",
+          "sted": "Fana",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Instruktør",
+          "timer": 2.5,
+          "sats": 250
+        }
+      ]
+    },
+    {
+      "name": "Nora",
+      "lastName": "Lund",
+      "dateOfBirth": "1999-01-15",
+      "konto": "50515253545",
+      "bruttoLonnAr": 26000,
+      "skattAr": 6500,
+      "bruttoLonnDag": 1750,
+      "skattDag": 438,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-11",
+          "periodeTil": "2025-10-25",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Nybegynnere",
+          "rolle": "Assistent",
+          "timer": 8.5,
+          "sats": 200
+        }
+      ]
+    },
+    {
+      "name": "Magnus",
+      "lastName": "Vik",
+      "dateOfBirth": "1993-05-22",
+      "konto": "60616263646",
+      "bruttoLonnAr": 59000,
+      "skattAr": 14750,
+      "bruttoLonnDag": 4000,
+      "skattDag": 1000,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-01",
+          "periodeTil": "2025-10-14",
+          "sted": "Åsane",
+          "gruppe": "Videregående",
+          "rolle": "Koordinator",
+          "timer": 4.5,
+          "sats": 350
+        },
+        {
+          "periodeFra": "2025-10-15",
+          "periodeTil": "2025-10-31",
+          "sted": "Laksevåg",
+          "gruppe": "Voksne",
+          "rolle": "Instruktør",
+          "timer": 8,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Ida",
+      "lastName": "Eide",
+      "dateOfBirth": "1997-12-09",
+      "konto": "70717273747",
+      "bruttoLonnAr": 33000,
+      "skattAr": 8250,
+      "bruttoLonnDag": 2100,
+      "skattDag": 525,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-06",
+          "periodeTil": "2025-10-20",
+          "sted": "Fyllingsdalen",
+          "gruppe": "Barn 6-10 år",
+          "rolle": "Instruktør",
+          "timer": 8,
+          "sats": 250
+        }
+      ]
+    },
+    {
+      "name": "Markus",
+      "lastName": "Holm",
+      "dateOfBirth": "1991-09-26",
+      "konto": "80818283848",
+      "bruttoLonnAr": 71000,
+      "skattAr": 17750,
+      "bruttoLonnDag": 4900,
+      "skattDag": 1225,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-01",
+          "periodeTil": "2025-10-15",
+          "sted": "Bergen Sentrum",
+          "gruppe": "Voksne",
+          "rolle": "Koordinator",
+          "timer": 6,
+          "sats": 350
+        },
+        {
+          "periodeFra": "2025-10-16",
+          "periodeTil": "2025-10-31",
+          "sted": "Fana",
+          "gruppe": "Videregående",
+          "rolle": "Instruktør",
+          "timer": 10,
+          "sats": 300
+        }
+      ]
+    },
+    {
+      "name": "Julie",
+      "lastName": "Strand",
+      "dateOfBirth": "2000-04-13",
+      "konto": "90919293949",
+      "bruttoLonnAr": 22000,
+      "skattAr": 5500,
+      "bruttoLonnDag": 1500,
+      "skattDag": 375,
+      "datoUtbetalt": "2025-10-31",
+      "arbeid": [
+        {
+          "periodeFra": "2025-10-13",
+          "periodeTil": "2025-10-27",
+          "sted": "Åsane",
+          "gruppe": "Nybegynnere",
+          "rolle": "Assistent",
+          "timer": 7.5,
+          "sats": 200
+        }
+      ]
+    }
+  ]
+}

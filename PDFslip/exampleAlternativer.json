@@ -1,0 +1,28 @@
+{
+  "stedAlternativer": [
+    {"sted": "Bergen Sentrum"},
+    {"sted": "Åsane"},
+    {"sted": "Laksevåg"},
+    {"sted": "Fyllingsdalen"},
+    {"sted": "Fana"}
+  ],
+  "gruppeAlternativer": [
+    {"gruppe": "Barn 6-10 år"},
+    {"gruppe": "Ungdom 11-15 år"},
+    {"gruppe": "Voksne"},
+    {"gruppe": "Nybegynnere"},
+    {"gruppe": "Videregående"}
+  ],
+  "rolleAlternativer": [
+    {"rolle": "Instruktør"},
+    {"rolle": "Assistent"},
+    {"rolle": "Koordinator"},
+    {"rolle": "Vikar"}
+  ],
+  "satsAlternativer": [
+    {"sats": 200},
+    {"sats": 250},
+    {"sats": 300},
+    {"sats": 350}
+  ]
+}
